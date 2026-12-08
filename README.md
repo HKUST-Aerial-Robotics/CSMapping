@@ -4,6 +4,7 @@
 
 <p>
 <a href="https://arxiv.org/abs/2512.03510"><img src="https://img.shields.io/badge/arXiv-2512.03510-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a>
+<a href="https://qiaozhijian.github.io/csmapping/"><img src="https://img.shields.io/badge/Project-Page-2F80ED?logo=googlechrome&logoColor=white" alt="Project page"></a>
 <a href="https://huggingface.co/GeorgeJay98/CSMapping"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Weights-FFD21E" alt="Weights on Hugging Face"></a>
 <a href="https://huggingface.co/datasets/GeorgeJay98/CSMapping-data"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Data-FFD21E" alt="Data on Hugging Face"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-3DA639" alt="License: GPL-3.0-or-later"></a>
