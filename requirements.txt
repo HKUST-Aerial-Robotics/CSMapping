@@ -1,0 +1,25 @@
+# Python 3.11 or 3.12. Install a PyTorch build that matches your CUDA runtime first.
+numpy>=1.26,<2
+pyarrow>=14,<26
+h5py>=3.10
+scipy>=1.11
+ijson>=3.2
+tqdm>=4.60
+typing-extensions>=4.6
+# mapping
+torch>=2.6
+networkx>=3
+shapely>=1.8.5
+open3d-cpu>=0.18
+scikit-image>=0.24
+opencv-python-headless>=4.8,<4.12
+concave-hull>=0.1
+# data preparation
+nuscenes-devkit>=1.1.11
+geopandas>=0.14
+# training and evaluation
+lightning>=2.5
+diffusers>=0.33
+# demo rendering
+pillow>=10.1
+numba>=0.61

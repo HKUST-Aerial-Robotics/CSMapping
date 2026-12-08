@@ -1,0 +1,9 @@
+# Copy this file next to your raw and detector-export inputs. All relative inputs
+# and arguments are resolved from this file's directory. Outputs are relative to --data-root.
+
+[[stage]]
+id = "av2-maptrv2"
+task = "maptr-scenes"
+args = ["--dataset", "av2", "--raw-root", "argoverse2/sensor/val", "--predictions", "detectors/av2map_results.json", "--annotations", "detectors/av2_gt_map_anns_val.json"]
+inputs = ["argoverse2/sensor/val/*/city_SE3_egovehicle.feather", "argoverse2/sensor/val/*/map/log_map_archive_*.json", "detectors/av2map_results.json", "detectors/av2_gt_map_anns_val.json"]
+outputs = ["scenes/av2/maptrv2"]

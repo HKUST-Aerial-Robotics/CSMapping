@@ -1,0 +1,13 @@
+diff --git a/mmcv/parallel/_functions.py b/mmcv/parallel/_functions.py
+index 43580b46f982421f7fb8ebcac4b55625fe8f9935..dce1370ca4a4ed5e34eb00cbd0d79d63487f5058 100644
+--- a/mmcv/parallel/_functions.py
++++ b/mmcv/parallel/_functions.py
+@@ -72,7 +72,7 @@ class Scatter:
+         streams = None
+         if input_device == -1 and target_gpus != [-1]:
+             # Perform CPU to GPU copies in a background stream
+-            streams = [_get_stream(device) for device in target_gpus]
++            streams = [_get_stream(torch.device('cuda', device)) for device in target_gpus]
+ 
+         outputs = scatter(input, target_gpus, streams)
+         # Synchronize with the copy stream

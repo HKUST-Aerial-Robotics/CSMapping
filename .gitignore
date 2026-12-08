@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+data/
+outputs/
+lightning_logs/
+*.ckpt
+*.parquet
+*.h5
+*.pkl
+

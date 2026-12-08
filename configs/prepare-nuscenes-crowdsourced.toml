@@ -1,0 +1,52 @@
+# Copy this file next to your raw and detector-export inputs. All relative inputs
+# and arguments are resolved from this file's directory. Outputs are relative to --data-root.
+
+[[stage]]
+id = "nuscenes-maptrv2"
+task = "maptr-scenes"
+args = ["--dataset", "nuscenes", "--raw-root", "nuscenes", "--predictions", "detectors/nuscmap_results.json", "--annotations", "detectors/nuscenes_map_infos_temporal_all.pkl"]
+inputs = ["nuscenes/v1.0-trainval/scene.json", "nuscenes/v1.0-test/scene.json", "detectors/nuscmap_results.json", "detectors/nuscenes_map_infos_temporal_all.pkl"]
+outputs = ["scenes/nuscenes/maptrv2"]
+
+[[stage]]
+id = "paper-regions"
+task = "regions"
+args = ["--raw-root", "nuscenes", "--sd-root", "nuscenes/open_street_map", "--workers", "8"]
+inputs = ["nuscenes/maps/expansion/*.json", "nuscenes/open_street_map/*.shp",
+          "nuscenes/open_street_map/*.shx", "nuscenes/open_street_map/*.dbf",
+          "nuscenes/open_street_map/*.prj"]
+data_inputs = ["scenes/nuscenes/maptrv2"]
+outputs = ["regions", "observations"]
+
+[[stage]]
+id = "evaluation-sd-conditions"
+task = "sd-conditions"
+args = ["--raw-root", "nuscenes"]
+inputs = ["nuscenes/maps/expansion/*.json"]
+data_inputs = ["regions"]
+outputs = ["conditions/sd"]
+
+[[stage]]
+id = "training-patches"
+task = "patches"
+args = ["--raw-root", "nuscenes", "--sd-root", "nuscenes/open_street_map", "--workers", "8"]
+inputs = ["nuscenes/maps/expansion/*.json", "nuscenes/open_street_map/*.shp",
+          "nuscenes/open_street_map/*.shx", "nuscenes/open_street_map/*.dbf",
+          "nuscenes/open_street_map/*.prj"]
+outputs = ["patches/nuscenes"]
+
+[[stage]]
+id = "training-split"
+task = "splits"
+args = []
+inputs = []
+data_inputs = ["regions", "patches/nuscenes"]
+outputs = ["splits/nuscenes/exclude-10"]
+
+[[stage]]
+id = "vector-initializers"
+task = "initializers"
+args = ["--source", "recomputed"]
+inputs = []
+data_inputs = ["regions", "scenes/nuscenes/maptrv2"]
+outputs = ["vector_initializers/recomputed"]
