@@ -2,6 +2,8 @@
 
 <h1>CSMapping: Scalable Crowdsourced Semantic Mapping with Generative Map Priors for Autonomous Driving</h1>
 
+<p><strong>Accepted for publication in IEEE Transactions on Robotics (T-RO)</strong></p>
+
 <p>
 <a href="https://arxiv.org/abs/2512.03510"><img src="https://img.shields.io/badge/arXiv-2512.03510-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a>
 <a href="https://qiaozhijian.github.io/csmapping/"><img src="https://img.shields.io/badge/Project-Page-2F80ED?logo=googlechrome&logoColor=white" alt="Project page"></a>
@@ -103,10 +105,11 @@ The code is released under GPL-3.0-or-later ([LICENSE](LICENSE)). The bundled CD
 ## Citation
 
 ```bibtex
-@article{qiao2025csmapping,
+@article{qiao_csmapping,
   title   = {{CSMapping}: Scalable Crowdsourced Semantic Mapping with Generative Map Priors for Autonomous Driving},
   author  = {Qiao, Zhijian and Yu, Zehuan and Li, Tong and Chou, Chih-Chung and Ding, Wenchao and Shen, Shaojie},
-  journal = {arXiv preprint arXiv:2512.03510},
-  year    = {2025}
+  journal = {IEEE Transactions on Robotics},
+  note    = {Accepted for publication},
+  url     = {https://arxiv.org/abs/2512.03510}
 }
 ```
