@@ -4,6 +4,8 @@
 
 <p><strong>Accepted for publication in IEEE Transactions on Robotics (T-RO)</strong></p>
 
+<p><a href="docs/CSMapping-Appendix.pdf?raw=true">Appendices A–I (PDF, 8 pages)</a> for the accepted manuscript</p>
+
 <p>
 <a href="https://arxiv.org/abs/2512.03510"><img src="https://img.shields.io/badge/arXiv-2512.03510-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a>
 <a href="https://qiaozhijian.github.io/csmapping/"><img src="https://img.shields.io/badge/Project-Page-2F80ED?logo=googlechrome&logoColor=white" alt="Project page"></a>
